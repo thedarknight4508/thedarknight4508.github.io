@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.thedarknight4508.deepwork",
+        "sha256_cert_fingerprints": ["4E:D7:66:C4:18:ED:AF:7F:3F:1D:95:B7:FA:B9:58:F9:74:93:03:50:43:19:51:32:42:98:3F:66:78:BF:A5:62"]
+      }
+    }]
